@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.youtube.com/@nexuslaboolab"><img src="https://img.shields.io/badge/YouTube-%40nexuslaboolab-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://note.com/nexuslaboo"><img src="https://img.shields.io/badge/note-nexuslaboo-41C9B4?style=flat-square" alt="note" /></a>
   <a href="https://github.com/nexuslaboolab"><img src="https://img.shields.io/badge/GitHub-nexuslaboolab-0A192F?style=flat-square&logo=github" alt="GitHub" /></a>
   <img src="https://img.shields.io/badge/GPU-RX%209060%20XT%2016GB-ED1C24?style=flat-square" alt="RX 9060 XT 16GB" />
@@ -54,7 +55,7 @@
 ## Links / リンク
 
 - **Articles & Field Notes (JA)**: [note.com/nexuslaboo](https://note.com/nexuslaboo)
-- **YouTube (Ch.2)**: *Coming live with Ep.01*
+- **YouTube (Ch.2)**: [youtube.com/@nexuslaboolab](https://www.youtube.com/@nexuslaboolab)
 
 ---
 
