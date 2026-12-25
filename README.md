@@ -46,9 +46,10 @@
 
 | Episode | Topic | Status |
 | :--- | :--- | :---: |
-| **Ep.01** | **16GB GPU 6-Model Local AI Showdown + Strata v0.2.37 A/B** (`Bonsai 2.5` / `Gemma 4` / `Nemotron Cascade 3` / `Qwen4-35B-A3B`) | Release Prep |
-| **Ep.02** | **80B MoE (`Qwen3-Next-80B-A3B`) on 32GB RAM via NVMe Streaming** (`Janas-LLM` vs `llama.cpp` on AMD) | In Progress |
-| **Ep.03** | **ESP32-S3 Rotary Knob 3D Globe × Live AIS / ADS-B** (RTL-SDR RF mode + Internet fallback mode) | Planned |
+| [**Ep.01**](https://github.com/nexuslaboolab/ep01-rx9060xt-16gb-nvidia-dory2-cascade3-bench) | **16GB GPU 6-Model Local AI Showdown + Strata v0.2.37 A/B** (`NVIDIA Dory 2.0 4B` / `Cascade 3 30B` / `Bonsai 2.5` / `Gemma 4` / `Qwen4-35B-A3B`) | Live (Dec 25) |
+| [**Ep.02**](https://github.com/nexuslaboolab/ep02-janas-llm-qwen3-80b-minipc-bench) | **80B MoE (`Qwen3-Next-80B-A3B`) on 32GB RAM via NVMe Streaming** (`Janas-LLM` vs `llama.cpp` on AMD) | Bench Repo Live |
+| **Ep.03** | **AI-EDC: Ultra-Light Edge AI** (`LFM3/DFlash2` & `Gemma 4 E2B/E4B` via `LiteRT-LM`) × **ESP32-S3 Rotary Knob Controller** | In Progress |
+| **Ep.04** | **ESP32-S3 Rotary Knob 3D Globe × Live AIS / ADS-B** (RTL-SDR RF mode + Internet fallback mode) | Planned |
 
 ---
 
